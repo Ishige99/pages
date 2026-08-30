@@ -1,20 +1,20 @@
 {
-  "short_name": "Osamu Ishiyama",
-  "name": "Osamu Ishiyama — Software Engineer / AI Engineer",
+  "short_name": "Osamu Ishiyama's page",
+  "name": "Osamu Ishiyama's page",
   "icons": [
     {
-      "src": "cat-avatar-192.png",
+      "src": "logo192.png",
       "type": "image/png",
       "sizes": "192x192"
     },
     {
-      "src": "cat-avatar-512.png",
+      "src": "logo512.png",
       "type": "image/png",
       "sizes": "512x512"
     }
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#f4efe5",
-  "background_color": "#f4efe5"
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff"
 }
